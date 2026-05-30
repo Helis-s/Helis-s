@@ -1,16 +1,34 @@
-## Hi there 👋
+# Привет, я Даша (Helis)!
 
-<!--
-**Helis-s/Helis-s** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Обо мне
+- Студентка университета, факультет прикладной информатики в дизайне
+- Цель: Стать крутым веб-дизайнером
+- Сейчас изучаю: GitHub, веб-разработку
 
-Here are some ideas to get you started:
+## Чем занимаюсь
+- Веб-дизайн — создаю красивые и удобные интерфейсы
+- Верстка HTML/CSS — превращаю дизайн в рабочие веб-страницы
+- Осваиваю современные фронтенд-технологии
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Технологии и инструменты
+- GitHub
+- HTML5
+- CSS3
+- Figma
+- Photoshop
+
+## Дизайн-инструменты
+- Figma — прототипирование и дизайн интерфейсов
+- CorelDRAW — векторная графика
+- Adobe Photoshop — обработка растровых изображений
+
+## Мои цели на ближайшее время
+- Закрепить навыки работы с GitHub
+- Создать несколько учебных проектов
+
+## Мои проекты
+- Некоторый мои работы можете посмотреть у меня в Pinterest: [https://pin.it/2oVJlAeqe]
+
+## Контакты
+- Email: [daiimoonmin@gmail.com]
+- Tg: @I06iry
